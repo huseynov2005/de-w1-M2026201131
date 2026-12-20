@@ -1,6 +1,6 @@
 # Hesabat — Həftə 1: Mühit, formatlar və böyük fayllar
 
-**Rüstəm Hüseynov** · ID **M2026201131** (generator üçün `2026201131`) · Qrup **M656a**
+**Rüstəm Hüseynov** · ID **M2026201131** (generator üçün `2026201131`) · Qrup **M656a1**
 Data: `sales_2026201131.csv` — **1 156 389 sətir**, **46.875 MB**, 6 kateqoriya × 4 mağaza = **24 qrup**.
 Bütün müddətlər bu kompüterdə 3 ölçmənin **medianıdır**.
 
