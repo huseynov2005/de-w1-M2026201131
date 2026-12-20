@@ -8,14 +8,14 @@ Bütün müddətlər bu kompüterdə 3 ölçmənin **medianıdır**.
 
 | Format | Ölçü, MB | Yazma, s | Tam oxuma, s | Yalnız `amount`, s |
 | --- | ---: | ---: | ---: | ---: |
-| CSV (mənbə) | 46.875 | — | 0.7270 | 0.7908 |
-| JSON Lines | 115.795 | 4.9113 | 2.1880 | 2.4104 |
-| Parquet (snappy) | 9.067 | 0.4942 | **0.0430** | **0.0046** |
-| **Parquet (zstd)** | **5.644** | 0.4877 | 0.0569 | 0.0058 |
+| CSV (mənbə) | 46.875 | — | 0.8035 | 0.9165 |
+| JSON Lines | 115.795 | 4.9665 | 2.3323 | 5.6447 |
+| Parquet (snappy) | 9.067 | 1.1039 | **0.0959** | **0.0108** |
+| **Parquet (zstd)** | **5.644** | 1.1417 | 0.1126 | 0.0130 |
 
 Bu data üçün ən səmərəli format **Parquet (zstd)**: CSV-dən **8.3 dəfə**, JSON Lines-dan
-**20.5 dəfə** kiçikdir; tam oxuma 0.0569 s, yalnız `amount` 0.0058 s.
-Əgər məqsəd yalnız sürətdirsə, snappy tam oxumada 0.0430 s ilə bir qədər öndədir,
+**20.5 dəfə** kiçikdir; tam oxuma 0.1126 s, yalnız `amount` 0.0130 s.
+Əgər məqsəd yalnız sürətdirsə, snappy tam oxumada 0.0959 s ilə bir qədər öndədir,
 lakin 9.067 MB yer tutur. JSON Lines 115.795 MB olmaqla CSV-dən də böyükdür: hər sətirdə
 açar adları (`"id"`, `"category"`, `"store"`, `"amount"`, `"sold_at"`) təkrarlanır,
 Parquet isə sxemanı bir dəfə saxlayıb sütunları sıxışdırır.

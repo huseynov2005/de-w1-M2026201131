@@ -24,14 +24,14 @@ düzəliş etmək itkisiz həll oldu; etibarsız sətir sayı **0** qaldı.
 
 ## 3. Saxlama formatı: Parquet (zstd)
 
-**Seçdim:** `Parquet (zstd)` — **5.644 MB**, yazma **0.4877 s**, tam oxuma **0.0569 s**,
-yalnız `amount` **0.0058 s**.
-**Rədd etdim:** JSON Lines (**115.795 MB**, yazma **4.9113 s**, oxuma **2.1880 s**) və
-CSV-ni əsas format kimi saxlamaq (**46.875 MB**, oxuma **0.7270 s**).
+**Seçdim:** `Parquet (zstd)` — **5.644 MB**, yazma **1.1417 s**, tam oxuma **0.1126 s**,
+yalnız `amount` **0.0130 s**.
+**Rədd etdim:** JSON Lines (**115.795 MB**, yazma **4.9665 s**, oxuma **2.3323 s**) və
+CSV-ni əsas format kimi saxlamaq (**46.875 MB**, oxuma **0.8035 s**).
 **Səbəb:** JSON Lines açar adlarını hər sətirdə təkrarlayır, CSV isə tipləri saxlamır
 (`DESCRIBE` görə `amount = VARCHAR`). Zstd faylı CSV-dən 8.3 dəfə kiçikdir; metadata
 2 row group və `amount` üçün min **0.21** / max **3120.92** statistika saxlayır.
-Snappy bir qədər tez oxunur (0.0430 s), lakin 9.067 MB olduğu üçün arxiv üçün zstd seçdim.
+Snappy bir qədər tez oxunur (0.0959 s), lakin 9.067 MB olduğu üçün arxiv üçün zstd seçdim.
 
 ## 4. `store` sütununun oxunması
 
