@@ -1,6 +1,6 @@
 # Həftə 1 — Mühit, formatlar və böyük fayllar
 
-**Tələbə:** Rüstəm Hüseynov · **ID:** M2026201131 (generator üçün `2026201131`) · **Qrup:** M656a
+**Tələbə:** Rüstəm Hüseynov · **ID:** M2026201131 (generator üçün `2026201131`) · **Qrup:** M656a1
 
 Bu repo Python ilə Data Mühəndisliyi fənni üzrə fərdi tapşırığın icrasıdır.
 Bütün rəqəmlər `python gen_w1.py 2026201131` ilə yaradılmış öz data üzərində ölçülmüşdür.
