@@ -98,7 +98,7 @@ def main(sid: int) -> None:
         },
         "JSON Lines": {
             "path": jsonl,
-            "write": None,
+            "write": (lambda p: write_jsonl(src, p), jsonl),
             "full": (read_all_jsonl, jsonl),
             "amount": (read_amount_jsonl, jsonl),
         },
