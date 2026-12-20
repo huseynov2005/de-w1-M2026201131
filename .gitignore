@@ -1,14 +1,14 @@
-# Generated data files — never upload
+# Generated data — never upload
 data/
-sales_*.csv
+*.csv
 *.parquet
 *.jsonl
 
 # Python
-__pycache__/
-*.py[cod]
 .venv/
 venv/
+__pycache__/
+*.py[cod]
 .pytest_cache/
 
 # OS / editor
